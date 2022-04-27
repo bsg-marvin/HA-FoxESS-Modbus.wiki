@@ -8,4 +8,5 @@ Set up
 
 Connecting RS485 to FoxESS H1 inverter:
 
+![PIN definitions](https://raw.githubusercontent.com/bsg-marvin/HA-FoxESS-Modbus/main/PIN_definitions.jpg)
 
