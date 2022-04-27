@@ -1,6 +1,6 @@
 Welcome to the HA-FoxESS-Modbus wiki!
 
-This is fork of [StealthChesnut/HA-FoxESS-Modbus](https://github.com/StealthChesnut/HA-FoxESS-Modbus) adapted for my system with a few additional sensors.
+Based on [StealthChesnut/HA-FoxESS-Modbus](https://github.com/StealthChesnut/HA-FoxESS-Modbus) adapted for my system with a few additional sensors.
 
 Set up
 1. Raspberry Pi 3 with HAAS installed - [guide here](https://www.home-assistant.io/installation/raspberrypi/)
